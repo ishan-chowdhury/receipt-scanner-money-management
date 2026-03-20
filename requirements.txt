@@ -1,7 +1,9 @@
 opencv-python
 numpy
 pytesseract
-
+fastapi
+uvicorn[standard]
+python-multipart
 pandas
 matplotlib
 jupyter
